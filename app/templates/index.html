@@ -1,0 +1,20 @@
+{% extends "base.html" %}
+{% block content %}
+<h1>Welcome to Car Rental 🚗</h1>
+<p>Choose your car and book easily!</p>
+<div class="row">
+{% for v in vehicles %}
+<div class="col-md-4 mb-3">
+    <div class="card">
+        <div class="card-body">
+            <h5>{{ v.name }}</h5>
+            <p>{{ v.brand }} • {{ v.seats }} Seats</p>
+            <p><b>₹{{ v.price_per_day }} / day</b></p>
+            <p>{{ v.description }}</p>
+            <a href="/book/{{ v.id }}" class="btn btn-primary">Book Now</a>
+        </div>
+    </div>
+</div>
+{% endfor %}
+</div>
+{% endblock %}

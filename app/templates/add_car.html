@@ -1,0 +1,13 @@
+{% extends "base.html" %}
+{% block content %}
+<h2>Add New Car</h2>
+<form method="POST">
+<input name="name" placeholder="Car Name - Ex: Fortuner" required><br><br>
+<input name="brand" placeholder="Brand - Ex: Toyota" required><br><br>
+<input name="price" type="number" placeholder="Price per day" required><br><br>
+<input name="seats" type="number" placeholder="Seats" required><br><br>
+<input name="fuel" placeholder="Fuel - Petrol / Diesel" required><br><br>
+<input name="image" placeholder="Image URL" required><br><br>
+<button type="submit">Add Car</button>
+</form>
+{% endblock %}

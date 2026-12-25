@@ -1,0 +1,12 @@
+{% extends "base.html" %}
+{% block content %}
+<h2>Book {{ vehicle.name }}</h2>
+<p>₹{{ vehicle.price_per_day }} / day</p>
+<form method="POST">
+<label>Start Date</label>
+<input name="start_date" type="date" class="form-control mb-2" required>
+<label>End Date</label>
+<input name="end_date" type="date" class="form-control mb-2" required>
+<button class="btn btn-success">Confirm Booking</button>
+</form>
+{% endblock %}
