@@ -11,11 +11,11 @@
         <div>
             <a href="/" class="text-white mx-2 text-decoration-none">Home</a>
 <a href="/vehicles" class="text-white mx-2 text-decoration-none">Vehicles</a>
+{% if current_user.is_authenticated %}
+<a href="/my_bookings" class="text-white mx-2 text-decoration-none">My Bookings</a>
 {% if current_user.is_admin %}
 <a href="/admin" class="text-white mx-2 text-decoration-none" style="color:orange !important;">Admin Panel</a>
 {% endif %}
-{% if current_user.is_authenticated %}
-<a href="/my_bookings" class="text-white mx-2 text-decoration-none">My Bookings</a>
 <a href="/logout" class="text-white mx-2 text-decoration-none" style="color:yellow !important;">Logout ({{ current_user.name }})</a>
 {% else %}
 <a href="/login" class="text-white mx-2 text-decoration-none">Login</a>
