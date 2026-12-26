@@ -1,36 +1,25 @@
 # Car Rental Website
 
-Flask + SQLite tho chesina Car Rental Website.
-Users cars chusi, book chesukovachu. Admin kotta cars add cheyachu.
+A complete Car Rental Management System built with Flask, MySQL/SQLite, HTML, CSS, JavaScript.
+
+Users can browse cars, check availability, book cars, and admins can manage fleet, bookings and users.
 
 ## Features
-- User Register / Login
-- Cars chudatam (Home / Vehicles)
-- Car Book cheyatam
-- My Bookings lo bookings chudatam
-- Admin - Car Add / Delete
+- User Registration & Login
+- Browse Cars with Search & Filter
+- Car Booking with Date Selection
+- Booking History & Cancellation
+- Admin Dashboard
+- Add / Edit / Delete Cars (Fleet Management)
+- Manage Bookings & Users
+- Responsive Design
 
 ## Tech Stack
-- Python - Flask
-- SQLite - Database
-- HTML, CSS, Bootstrap - Frontend
-- SQLAlchemy - ORM
+- Backend: Python Flask
+- Frontend: HTML, CSS, JavaScript, Bootstrap
+- Database: SQLite / MySQL
+- Authentication: Flask-Login
 
-## Run Cheyatam
+## How to Run
 
-1. Requirements install cheyi:
-pip install -r requirements.txt
-
-2. Server start cheyi:
-python run.py
-
-3. Browser lo open cheyi:
-http://127.0.0.1:5000
-
-## Admin Login
-Email: admin@rent.com
-Password: admin123
-
-## Test User
-Email: manogna@gmail.com
-Password: manogna123
+1. Clone the repo
